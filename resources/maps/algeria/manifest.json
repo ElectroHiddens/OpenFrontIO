@@ -1,0 +1,160 @@
+{
+  "categories": ["africa", "countries"],
+  "id": "Algeria",
+  "map": {
+    "height": 2136,
+    "num_land_tiles": 2015823,
+    "width": 2140
+  },
+  "map16x": {
+    "height": 534,
+    "num_land_tiles": 124959,
+    "width": 535
+  },
+  "map4x": {
+    "height": 1068,
+    "num_land_tiles": 502516,
+    "width": 1070
+  },
+  "name": "Algeria",
+  "nations": [
+    {
+      "coordinates": [1271, 145],
+      "name": "Kingdom of Koukou"
+    },
+    {
+      "coordinates": [1388, 184],
+      "name": "Kingdom of A�t Abbas"
+    },
+    {
+      "coordinates": [1725, 705],
+      "name": "Sultanate of Touggourt"
+    },
+    {
+      "coordinates": [1287, 548],
+      "name": "A�t M'zab Confederation"
+    },
+    {
+      "coordinates": [1545, 1525],
+      "name": "Kel Ahaggar"
+    },
+    {
+      "coordinates": [846, 325],
+      "name": "Kingdom of Tlemcen"
+    },
+    {
+      "coordinates": [1473, 306],
+      "name": "Kingdom of the Aur�s"
+    },
+    {
+      "coordinates": [864, 442],
+      "name": "Emirate of Mascara"
+    },
+    {
+      "coordinates": [936, 1190],
+      "name": "Republic of Touat"
+    },
+    {
+      "coordinates": [940, 1010],
+      "name": "Republic of Gourara"
+    },
+    {
+      "coordinates": [1748, 1350],
+      "name": "Kel Ajjer Confederation"
+    },
+    {
+      "coordinates": [917, 564],
+      "name": "Awlad Sidi Shaykh"
+    },
+    {
+      "coordinates": [1401, 328],
+      "name": "Zab Emirate"
+    },
+    {
+      "coordinates": [1322, 661],
+      "name": "Sultanate of Ouargla"
+    },
+    {
+      "coordinates": [1389, 385],
+      "name": "Hammadid Dynasty"
+    },
+    {
+      "coordinates": [1629, 209],
+      "name": "Hafsid Emirate"
+    },
+    {
+      "coordinates": [1588, 327],
+      "name": "Kingdom of Nemencha"
+    },
+    {
+      "coordinates": [1526, 217],
+      "name": "Beylik of Constantine"
+    },
+    {
+      "coordinates": [1305, 344],
+      "name": "Rustamid Imamate"
+    },
+    {
+      "coordinates": [1079, 197],
+      "name": "Kingdom of Ouarsenis"
+    },
+    {
+      "coordinates": [1279, 249],
+      "name": "Zirid Dynasty"
+    },
+    {
+      "coordinates": [1221, 170],
+      "name": "Banu Mazghanna"
+    },
+    {
+      "coordinates": [1094, 198],
+      "name": "Emirate of T�n�s"
+    },
+    {
+      "coordinates": [1025, 432],
+      "name": "Trara Confederation"
+    },
+    {
+      "coordinates": [1451, 137],
+      "name": "Kutama Confederation"
+    },
+    {
+      "coordinates": [1068, 487],
+      "name": "Ammour Confederation"
+    },
+    {
+      "coordinates": [1292, 396],
+      "name": "Ouled Na�l Confederation"
+    },
+    {
+      "coordinates": [1316, 1191],
+      "name": "Republic of Tidikelt"
+    },
+    {
+      "coordinates": [1224, 790],
+      "name": "Sultanate of El Gol�a"
+    },
+    {
+      "coordinates": [1509, 462],
+      "name": "Souf Confederation"
+    },
+    {
+      "coordinates": [1211, 849],
+      "name": "Ch�amba Confederations"
+    },
+    {
+      "coordinates": [253, 1054],
+      "name": "Reguibat Confederation"
+    },
+    {
+      "coordinates": [1003, 1019],
+      "name": "Republic of Saoura"
+    },
+    {
+      "coordinates": [1323, 291],
+      "name": "Kingdom of Hodna"
+    }
+  ],
+  "themes": ["africa"],
+  "translation_key": "map.algeria"
+}
