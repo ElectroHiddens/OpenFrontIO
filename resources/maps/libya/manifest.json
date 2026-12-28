@@ -1,0 +1,80 @@
+{
+  "categories": ["africa", "countries", "new"],
+  "id": "Libya",
+  "map": {
+    "height": 2016,
+    "num_land_tiles": 2337288,
+    "width": 2144
+  },
+  "map16x": {
+    "height": 504,
+    "num_land_tiles": 145528,
+    "width": 536
+  },
+  "map4x": {
+    "height": 1008,
+    "num_land_tiles": 584322,
+    "width": 1072
+  },
+  "name": "Libya",
+  "nations": [
+    {
+      "coordinates": [739, 194],
+      "name": "Leptis Magna"
+    },
+    {
+      "coordinates": [807, 573],
+      "name": "Sokna"
+    },
+    {
+      "coordinates": [179, 482],
+      "name": "Ghadames"
+    },
+    {
+      "coordinates": [508, 978],
+      "name": "Murzuq"
+    },
+    {
+      "coordinates": [698, 1074],
+      "name": "Qatrun"
+    },
+    {
+      "coordinates": [230, 1121],
+      "name": "Ghat"
+    },
+    {
+      "coordinates": [1681, 1114],
+      "name": "Kufra"
+    },
+    {
+      "coordinates": [1880, 463],
+      "name": "Jaghbub"
+    },
+    {
+      "coordinates": [1528, 564],
+      "name": "Awjila"
+    },
+    {
+      "coordinates": [1460, 264],
+      "name": "Banu Sulaym"
+    },
+    {
+      "coordinates": [725, 649],
+      "name": "Banu Khattab Sultanate"
+    },
+    {
+      "coordinates": [825, 315],
+      "name": "Banu Khazran Emirate"
+    },
+    {
+      "coordinates": [601, 130],
+      "name": "Tripolitanian Republic"
+    },
+    {
+      "coordinates": [273, 868],
+      "name": "Kingdom the Garamantes"
+    }
+  ],
+  "themes": ["africa"],
+  "translation_key": "map.libya"
+}
