@@ -1,0 +1,68 @@
+{
+  "id": "Libya",
+  "name": "Libya",
+  "translation_key": "map.libya",
+  "categories": ["africa", "countries", "new"],
+	"location": { "lat": 27, "lon": 17 },
+	"author": "Electro Hiddens",
+  "nations": [
+		{
+			"coordinates": [739, 194],
+			"name": "Leptis Magna"
+		},
+		{
+			"coordinates": [807, 573],
+			"name": "Sokna"
+		},
+		{
+			"coordinates": [179, 482],
+			"name": "Ghadames"
+		},
+		{
+			"coordinates": [508, 978],
+			"name": "Murzuq"
+		},
+		{
+			"coordinates": [698, 1074],
+			"name": "Qatrun"
+		},
+		{
+			"coordinates": [230, 1121],
+			"name": "Ghat"
+		},
+		{
+			"coordinates": [1681, 1114],
+			"name": "Kufra"
+		},
+		{
+			"coordinates": [1880, 463],
+			"name": "Jaghbub"
+		},
+		{
+			"coordinates": [1528, 564],
+			"name": "Awjila"
+		},
+		{
+			"coordinates": [1460, 264],
+			"name": "Banu Sulaym"
+		},
+		{
+			"coordinates": [725, 649],
+			"name": "Banu Khattab Sultanate"
+		},
+		{
+			"coordinates": [825, 315],
+			"name": "Banu Khazran Emirate"
+		},
+		{
+			"coordinates": [601, 130],
+			"name": "Tripolitanian Republic"
+		},
+		{
+			"coordinates": [273, 868],
+			"name": "Kingdom the Garamantes"
+		}
+		],
+"themes": ["africa"]
+}
+
